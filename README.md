@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Abdelkarim AIT HQI, also 8HQI, R&amp;D developer, Marrakech. Each letter plugs into one line that starts at an AI model: SEO data, browser, payments, CMS, database, social.">
+  <img src="assets/signature-light.svg" width="100%" alt="Abdelkarim AIT HQI, also 8HQI, R&amp;D developer, Marrakech. Each letter plugs into one line that starts at an AI model: AI agent, MCP server, LLM API, automation, workflows, tools.">
 </picture>
 
 # Repeated work, turned into tools
