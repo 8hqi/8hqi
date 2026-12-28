@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Abdelkarim AIT HQI, also 8HQI, R&amp;D developer, Marrakech. Each letter plugs into one line that starts at an AI model: AI agent, MCP server, LLM API, automation, workflows, tools.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Abdelkarim AIT HQI, also 8HQI, R&amp;D developer, Marrakech. Each letter plugs into one line that starts at an AI model: AI agent, MCP server, LLM API, automation, workflows, tools.">
 </picture>
 
 # Repeated work, turned into tools
