@@ -1,37 +1,41 @@
-## Hello World 👋<hr/>
-<img align="right" alt="GIF" src="https://github.com/ait-79i/images/blob/main/mine.gif" width="500" height="320" />
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Abdelkarim AIT HQI, also 8HQI, R&amp;D developer, Marrakech. Each letter plugs into one line that starts at an AI model: SEO data, browser, payments, CMS, database, social.">
+</picture>
 
-Hi, I'm Abdelkarim AIT HQI, a passionate Full Stack Developer from Morocco. I specialize in building modern, efficient, and scalable web applications using a diverse tech stack.
+# Repeated work, turned into tools
 
-### 🚀 My Tech Stack
-- **Frontend**: React, Vue.js, Angular, TypeScript
-- **Backend**: Symfony, NestJS, PHP
-- **DevOps**: Docker, GitHub Actions, Traefik, GitLab
-- **Testing**: Cypress, Jest
-- **Project Management**: Jira, Agile methodologies
+I'm a full-stack R&D developer at Weshore, a digital agency in Marrakech. I build AI agents, MCP servers that connect models to real systems, and internal apps that save time for developers and the rest of the team.
 
-### 💼 Professional Experience
-- **Full Stack Developer** at Ice Animation (Remote, France) - Working with NestJS and Vue.js to build SaaS platforms for AI assistants
-- **Full Stack Developer** - Building web applications with Symfony and React, creating RESTful APIs, and optimizing database performance
+<a href="https://www.linkedin.com/in/8-hqi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
+<a href="https://8hqi.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="36" alt="Portfolio: 8hqi.com"></picture></a>
 
-### 🌱 What I'm passionate about
-- Building scalable and maintainable applications
-- Creating seamless user experiences
-- Implementing CI/CD pipelines for efficient development workflows
-- Following best practices (SOLID, DRY) and writing clean code
+## What I build at Weshore
 
-### 🎓 Education
-- **Diplôme de Technicien Spécialisé: Full Stack** - ISTA NTIC SYBA Marrakech
-- **DEUG en Sciences Économiques et de Gestion** - Faculté des sciences juridiques et sociales FSJES
-- **Baccalauréat en Physique-Chimie** - Riad Zahya Tamansourt
+- **[Weko Echo](https://www.wekoecho.com/):** a social media management SaaS that generates text, images and video with AI, then schedules and publishes posts to Facebook, Instagram, LinkedIn and Google Business. It includes Stripe subscriptions and billing. I built the full stack alone.
+- **Email agent:** built with Laravel, it separates client emails from spam and automatic messages, works out what each client needs, and creates a Salesforce task assigned to the right person.
+- **WordPress setup at scale:** a tool that initializes all types of WordPress sites, across 5,000+ sites. It installs themes automatically and activates or deactivates plugins dynamically.
+- **WordPress booking plugin:** lets visitors to client sites book appointments online.
+- **SEO tooling:** an internal application, built on the DataForSEO API, that helps improve the ranking of client sites.
+- **Automation:** browser automation and data collection with Python, Selenium and Playwright.
 
-I'm deeply inspired by the open-source community and believe in the power of collaboration and continuous learning. Whether it's contributing to projects, mentoring, or simply exploring new tech, I'm always eager to grow and share knowledge.
+## How I work with AI
 
-### 📫 Connect with me
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/method-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/method-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
+  <img src="assets/method-light.svg" width="100%" alt="Four steps. Spec: define the problem before any code. Pair: build, refactor and test with AI agents. Review: check every change, judgment stays human. Tool: turn repeated work into a team tool.">
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ait-79i)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/100009116640205)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ait79i/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/@ait_79i)
+## Other work
 
-![Profile views](https://komarev.com/ghpvc/?username=ait-79i&color=green) 
+- **ICE Animation:** a SaaS platform for AI assistants, with NestJS and Vue 3.
+- **Interim-Online-Pro, freelance:** a recruitment platform that uses NLP and OCR to match workers with companies, with NestJS and Angular.
+- **Make it Safe:** back-end development in PHP for a cybersecurity and GDPR compliance SaaS.
+
+## Tools
+
+TypeScript, PHP, Python, Laravel, NestJS, React, Vue, MySQL, PostgreSQL, Docker, Coolify, MCP and Claude Code.
