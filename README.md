@@ -39,3 +39,8 @@ I'm a full-stack R&D developer at Weshore, a digital agency in Marrakech. I buil
 ## Tools
 
 TypeScript, PHP, Python, Laravel, NestJS, React, Vue, MySQL, PostgreSQL, Docker, Coolify, MCP and Claude Code.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/words-dark.svg">
+  <img src="assets/words-light.svg" width="100%" alt="Abdelkarim: AI agents, MCP server, automation.">
+</picture>
